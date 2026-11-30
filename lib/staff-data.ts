@@ -53,17 +53,6 @@ export const founders: Founder[] = [
 
 export const team: TeamMember[] = [
   {
-    name: "Jaymi",
-    image: "/jaymi.png",
-    role: "Wedding Coordinator",
-    bio: "Jaymi's mission is simple: to make every couple feel celebrated, cared for, and completely at peace from the moment they arrive until the very last dance. She loves the quiet, intimate moments - the first look and the private last dance.",
-    funFacts: [
-      "Has a heart for adventure and would travel the world if she could.",
-      "Wedding day must-have: an iced mocha.",
-      "Every couple is prayed over and treated like royalty in her care.",
-    ],
-  },
-  {
     name: "April",
     image: "/april.jpg",
     imagePosition: "62% 28%",
@@ -111,17 +100,6 @@ export const team: TeamMember[] = [
     ],
   },
   {
-    name: "Jordan",
-    image: "/jordan.png",
-    role: "Team Member",
-    bio: "Every wedding needs someone who brings the energy - and that's Jordan. Whether he's serving guests or keeping the celebration going, he brings joy, positivity, and a contagious smile to every wedding day. His favorite part? The reception.",
-    funFacts: [
-      "If he had it his way, he'd be at the beach every chance he got.",
-      "Usually powered by homemade coffee - but a Monster Energy handles the busy days.",
-      "His goal is simple: make sure everyone feels welcomed and has a great time.",
-    ],
-  },
-  {
     name: "Blayton",
     image: "/blayton.jpg",
     imagePosition: "center 16%",
@@ -156,5 +134,13 @@ export const team: TeamMember[] = [
       'She said "I do" at 1513 at Stone Creek 14 years ago.',
       "Her wedding day must-haves are a full cup of coffee and the perfect playlist.",
     ],
+  },
+  {
+    name: "Ashley",
+    image: "/ashley.jpg",
+    role: "Kitchen Manager",
+    // Placeholder bio; shorter bio and fun-fact bullets will replace this.
+    bio: "Meet Ashley! She brings years of kitchen management experience to our team. She enjoys ensuring all the dinner details and cocktail hour appetizers are thought through and served with excellence. She ensures our staff is thoroughly prepared to serve your party from start to finish. When she's not serving our guests here at the venue, you can find her in her own kitchen making delicious meals for her 3 children and husband, all of whom are constantly hungry. She also enjoys hiking, attending her children's sporting events, and homeschooling. She also serves the young adult ministry at her church, alongside her husband, discipling them through pivotal moments in their lives as they learn and understand how to make their faith personal.",
+    funFacts: [],
   },
 ]
