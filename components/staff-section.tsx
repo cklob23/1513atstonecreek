@@ -73,25 +73,29 @@ export function StaffSection() {
                         sizes="(max-width: 768px) 100vw, 1200px"
                     />
                 </div>
-                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8">
                     {team.map((member) => (
                         <article
                             key={member.name}
-                            className="flex flex-col bg-secondary rounded-lg overflow-hidden shadow-md border border-border"
+                            className="mb-8 grid grid-rows-subgrid row-span-4 bg-secondary rounded-lg overflow-hidden shadow-md border border-border"
                         >
-                            <ResponsiveImage
-                                src={member.image || "/placeholder.svg"}
-                                alt={`Portrait of ${member.name}, ${member.role} at 1513 at Stone Creek`}
-                                className="w-full h-72 object-cover"
-                                style={member.imagePosition ? { objectPosition: member.imagePosition } : undefined}
-                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                            />
-                            <div className="flex flex-col flex-1 p-6">
+                            <div>
+                                <ResponsiveImage
+                                    src={member.image || "/placeholder.svg"}
+                                    alt={`Portrait of ${member.name}, ${member.role} at 1513 at Stone Creek`}
+                                    className="w-full h-72 object-cover"
+                                    style={member.imagePosition ? { objectPosition: member.imagePosition } : undefined}
+                                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                />
+                            </div>
+                            <div className="px-6 pt-6">
                                 <h4 className="font-serif text-2xl text-foreground">{member.name}</h4>
                                 <p className="text-sm uppercase tracking-wide text-primary mb-4">{member.role}</p>
-                                <p className={`text-muted-foreground leading-relaxed${member.funFacts.length > 0 ? " mb-4" : ""}`}>{member.bio}</p>
+                            </div>
+                            <p className={`px-6 text-muted-foreground leading-relaxed${member.funFacts.length > 0 ? " mb-4" : " pb-6"}`}>{member.bio}</p>
+                            <div className={member.funFacts.length > 0 ? "px-6 pb-6" : ""}>
                                 {member.funFacts.length > 0 ? (
-                                    <ul className="mt-auto space-y-2 pt-2 border-t border-border">
+                                    <ul className="space-y-2 pt-2 border-t border-border">
                                         {member.funFacts.map((fact, i) => (
                                             <li key={i} className="flex gap-2 text-sm text-muted-foreground leading-relaxed">
                                                 <span className="mt-1.5 h-1 w-1 flex-shrink-0 rounded-full bg-primary" aria-hidden="true" />

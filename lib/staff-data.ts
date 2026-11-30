@@ -139,8 +139,11 @@ export const team: TeamMember[] = [
     name: "Ashley",
     image: "/ashley.jpg",
     role: "Kitchen Manager",
-    // Placeholder bio; shorter bio and fun-fact bullets will replace this.
-    bio: "Meet Ashley! She brings years of kitchen management experience to our team. She enjoys ensuring all the dinner details and cocktail hour appetizers are thought through and served with excellence. She ensures our staff is thoroughly prepared to serve your party from start to finish. When she's not serving our guests here at the venue, you can find her in her own kitchen making delicious meals for her 3 children and husband, all of whom are constantly hungry. She also enjoys hiking, attending her children's sporting events, and homeschooling. She also serves the young adult ministry at her church, alongside her husband, discipling them through pivotal moments in their lives as they learn and understand how to make their faith personal.",
-    funFacts: [],
+    bio: "Meet Ashley! She brings years of kitchen management experience to our team and makes sure every dinner detail and cocktail hour appetizer is thought through and served with excellence. She ensures our staff is thoroughly prepared to serve your party from start to finish.",
+    funFacts: [
+      "Mom of 3 who homeschools, and her husband and kids are always hungry for her home cooking.",
+      "Loves hiking and cheering on her kids at their sporting events.",
+      "Serves the young adult ministry at her church alongside her husband.",
+    ],
   },
 ]
