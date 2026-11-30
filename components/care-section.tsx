@@ -12,7 +12,7 @@ const steps = [
   },
   {
     title: "Your wedding day",
-    body: "Jaymi, our Wedding Coordinator, cares for you from the moment you arrive until the last dance. The team sets the tables, places the florals, serves your people, and keeps the day unfolding so you can savor it.",
+    body: "Our coordinator cares for you from the moment you arrive until the last dance. The team sets the tables, places the florals, serves your people, and keeps the day unfolding so you can savor it.",
   },
 ]
 
@@ -30,7 +30,7 @@ export function CareSection() {
 
         <ol className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {steps.map((step, index) => (
-            <li key={step.title} className="bg-secondary rounded-lg border border-border p-8">
+            <li key={step.title} className="h-full bg-secondary rounded-lg border border-border p-8">
               <p className="font-serif text-3xl text-primary/40 mb-4">{String(index + 1).padStart(2, "0")}</p>
               <h3 className="font-serif text-2xl mb-4 text-foreground">{step.title}</h3>
               <p className="text-foreground/80 leading-relaxed">{step.body}</p>
